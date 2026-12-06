@@ -5,7 +5,7 @@ Three specialised agents collaborate in a self-correcting loop to produce ground
 reports — powered by live Tavily web search, FAISS RAG retrieval, MCP tool calling, multi-rubric
 critique, SSE streaming, session history, PDF export, and a built-in observability dashboard.
 
-🔗 **GitHub:** [astitvabajpai/NeuroResearch](https://github.com/astitvabajpai/NeuroResearch)
+🔗 **GitHub:** [prathvm-g/NeuroResearch](https://github.com/prathvm-g/NeuroResearch)
 🚀 **Live Demo:** [HuggingFace Spaces](https://huggingface.co/spaces/johncenaqweewewwe/neuroResearch)
 
 ---
